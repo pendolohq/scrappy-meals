@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # Bun only installs packages and runs the build scripts; Node runs everything.
 # Keep the version in step with packageManager in package.json.
-FROM oven/bun:1.4.3-alpine@sha256:629e17411f1f129dbec3af78d5af9c9f2a937435c80349437206c6b0b7422373 AS bun
+FROM oven/bun:1.4.5-alpine@sha256:da816670775f4c2b4e990b6b1847cf5540dcdc721a42033dd331ce7a88ba6a3b AS bun
 
 FROM node:26-alpine@sha256:6f08a523443ddedf52941874c203475b0ad503e859ad70cb26ab8be9a517dbd5 AS base
 ENV NEXT_TELEMETRY_DISABLED=1
